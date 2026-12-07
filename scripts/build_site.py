@@ -100,7 +100,7 @@ cd skills &amp;&amp; ./install.sh --list</code></pre>
     </div>
   </header>
 {{SECTIONS}}
-  <footer><a href="https://github.com/rohitjz/skills">rohitjz/skills on GitHub</a><span>MIT, except finance (Apache-2.0)</span><span>Generated from README.md by scripts/build_site.py</span></footer>
+  <footer><a href="https://github.com/rohitjz/skills">rohitjz/skills on GitHub</a><span>MIT, except finance (Apache-2.0) and ai-writing-audit (CC BY-SA 4.0)</span><span>Generated from README.md by scripts/build_site.py</span></footer>
 </main>
 </body>
 </html>

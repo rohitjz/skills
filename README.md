@@ -33,6 +33,7 @@ skills/
 | Skill | What it does |
 |---|---|
 | [pm-writing](skills/writing-and-presenting/pm-writing) | A writing system for PMs, distilled from Zinsser, Ogilvy, Orwell and Finshots, with an LLM-judge eval. |
+| [ai-writing-audit](skills/writing-and-presenting/ai-writing-audit) | Catch unsupported claims, citation failures, and chatbot residue before polishing a draft. Adapted from Wikipedia's "Signs of AI writing"; does not determine AI authorship. |
 | [patrick-winston-presentation](skills/writing-and-presenting/patrick-winston-presentation) | Coaches a talk with Patrick Winston's MIT "How to Speak" framework. |
 
 ### Finance
@@ -93,7 +94,9 @@ screenshots as an artifact.
 
 ## Licenses
 
-MIT ([LICENSE](LICENSE)), except `skills/finance/`, which is Apache-2.0.
+MIT ([LICENSE](LICENSE)), except `skills/finance/`, which is Apache-2.0, and
+[ai-writing-audit](skills/writing-and-presenting/ai-writing-audit/LICENSE), which is
+CC BY-SA 4.0 with attribution to Wikipedia contributors.
 
 Several skills also have standalone repos with demos and history:
 [elevate-ui](https://github.com/rohitjz/elevate-ui) ·
